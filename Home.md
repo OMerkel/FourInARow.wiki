@@ -1,0 +1,48 @@
+Welcome to the FourInARow wiki!
+
+# Changelog
+
+* initial commit (Four in a Row running in console version for one human player and random AI player)
+* First GitHub Action on community runner (As a build step to include in a tool chain) 
+
+# Todo
+
+## Next Steps
+
+* Remove PyLint warnings (Linter warnings)
+* create AUTHORS, LICENSE, CHANGELOG, README.md
+* SuperLinter (not just Linting, add Code Formatters)
+* Dependabot (Vulnerability alerts, invalid / insecure tooling, baseline configuration checking)
+* pip requirements.txt
+* pdm (package and dependency management, configuration management of Python packages)
+
+## Medium Priority
+
+* SW Architecture
+    * Python logging library usage
+    * module splitting
+        * move generator (legal moves)
+        * separate player or engine interface
+        * config handling like TOML, YAML, JSON, XML
+    * command line interface
+    * implementation of players
+        * human player (capable playing either one or the other side)
+        * random player
+        * minimax player (alpha-beta-search)
+        * MCTS/UCB applied to trees (UCT) player
+        * neural network / ML player
+        * Zero-Knowledge-ML-Player
+        * other approaches?
+* Shift Left
+* VSCode Extensions
+* unittest, Pytest
+* run tests as a GitHub action
+* coverage analysis (line coverage, branch coverage, function coverage, module coverage)
+* Gherkin as a test specification, requirements description, acceptance criteria for feature development
+* when to use which root cause search approach?
+    * Logging analysis (during runtime, post mortem),
+    * Application debugging,
+    * write unit test for current feature to be implemented or check current behavior
+    * write unit test before implementation to specify expected behavior
+* TDD
+* BDD (Python Behave)
