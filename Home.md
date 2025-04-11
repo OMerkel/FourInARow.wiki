@@ -1,22 +1,20 @@
 Welcome to the FourInARow wiki!
 
-# Changelog
-
-* initial commit (Four in a Row running in console version for one human player and random AI player)
-* First GitHub Action on community runner (As a build step to include in a tool chain) 
-
 # Todo
 
 ## Next Steps
 
-* Remove PyLint warnings (Linter warnings)
-* create AUTHORS, LICENSE, CHANGELOG, README.md
-* SuperLinter (not just Linting, add Code Formatters)
+* SuperLinter (not just Linting, add Code Formatters) as a GitHub action
+    * Pylint, Black, Flake8, Ruff, Linting MD, toml, json, yaml, jscpd, ...
+    * include SuperLinter as a badge in README reflecting the current status
 * Dependabot (Vulnerability alerts, invalid / insecure tooling, baseline configuration checking)
-* pip requirements.txt
-* pdm (package and dependency management, configuration management of Python packages)
+* application debugging (prefer debugpy over deprecated python debugger)
+    * https://code.visualstudio.com/docs/python/debugging
+    * launch.json : "type": "debugpy" instead "type": "python"
+* run tests and coverage analysis as a GitHub action
+    * Code Coverage badge and Test badge in README reflecting the current status
 
-## Medium Priority
+## Follow up
 
 * SW Architecture
     * Python logging library usage
@@ -24,6 +22,7 @@ Welcome to the FourInARow wiki!
         * move generator (legal moves)
         * separate player or engine interface
         * config handling like TOML, YAML, JSON, XML
+        * game history (iterate through history to replay)
     * command line interface
     * implementation of players
         * human player (capable playing either one or the other side)
@@ -33,11 +32,12 @@ Welcome to the FourInARow wiki!
         * neural network / ML player
         * Zero-Knowledge-ML-Player
         * other approaches?
+* Clean Code approaches and refactor
+    * Follow SOLID, SRP, OCP, LSP, ISP, DIP
+    * DRY, KISS, ...
 * Shift Left
 * VSCode Extensions
-* unittest, Pytest
-* run tests as a GitHub action
-* coverage analysis (line coverage, branch coverage, function coverage, module coverage)
+* Where does it make sense to batch script vs. procedural programming vs. Object orientation vs. Functional Programming ?
 * Gherkin as a test specification, requirements description, acceptance criteria for feature development
 * when to use which root cause search approach?
     * Logging analysis (during runtime, post mortem),
@@ -46,3 +46,4 @@ Welcome to the FourInARow wiki!
     * write unit test before implementation to specify expected behavior
 * TDD
 * BDD (Python Behave)
+* Functional Programming (FP) in Python -> Code rewrite or refactoring
