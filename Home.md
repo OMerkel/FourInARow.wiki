@@ -22,15 +22,15 @@ Welcome to the FourInARow wiki!
   - [stretch goal, but basic functionality] implementation of players
     - human player (capable playing either one or the other side)
     - random player
+    - minimax player (alpha-beta-search, negamax variant)
 
 ## Follow up
 
 - [mandatory] VSCode Extensions
 - [mandatory] Shift Left, Fail Early
--  SW Architecture
+- SW Architecture
   - [mandatory] Interfaces or Abstract Classes for engines
   - [stretch goal] implementation of players
-    - minimax player (alpha-beta-search)
     - MCTS/UCB applied to trees (UCT) player
     - neural network / ML player
     - Zero-Knowledge-ML-Player
